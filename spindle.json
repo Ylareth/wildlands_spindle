@@ -1,0 +1,12 @@
+{
+ "version":"0.1.0",
+ "name":"Wildlands RPG Companion",
+ "identifier":"wildlands_companion",
+ "author":"Wildlands",
+ "github":"https://github.com/YOUR-USERNAME/wildlands-spindle",
+ "homepage":"https://github.com/YOUR-USERNAME/wildlands-spindle",
+ "description":"Manual, persistent wolf RPG tracker: world, packs, wolves, relationships, health, gates and journal.",
+ "permissions":[],
+ "entry_backend":"dist/backend.js",
+ "entry_frontend":"dist/frontend.js"
+}
